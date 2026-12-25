@@ -1,0 +1,17 @@
+{
+  "description": "Catches error handlers that hide a failure, right after your agent writes them.",
+  "hooks": {
+    "PostToolUse": [
+      {
+        "matcher": "Edit|Write|MultiEdit|apply_patch",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "sh \"${CLAUDE_PLUGIN_ROOT}/hooks/run.sh\"",
+            "timeout": 15
+          }
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "name": "unhide",
+  "owner": {
+    "name": "smhndz"
+  },
+  "plugins": [
+    {
+      "name": "unhide",
+      "source": "./",
+      "description": "Catches error handlers that hide a failure, right after your agent writes them."
+    }
+  ]
+}
