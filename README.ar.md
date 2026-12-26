@@ -21,7 +21,9 @@
 
 ## التثبيت
 
-تحتاج Python 3.8 أو أحدث. في Claude Code:
+تحتاج Python 3.8 أو أحدث.
+
+**Claude Code**
 
 </div>
 
@@ -32,7 +34,85 @@
 
 <div dir="rtl">
 
-في Codex وغيره (لم أجربها هناك بعد):
+**Codex**
+
+</div>
+
+```bash
+codex plugin marketplace add smhndz/unhide
+codex plugin add unhide@unhide
+```
+
+<div dir="rtl">
+
+شغّل Codex واكتب `/hooks` ووافق على الـ hooks مرة واحدة. قبل ذلك لا تعمل.
+
+**Cursor**
+
+</div>
+
+```bash
+git clone https://github.com/smhndz/unhide "$HOME/.cursor/plugins/local/unhide"
+```
+
+<div dir="rtl">
+
+ثم أعد تحميل النافذة.
+
+**Antigravity CLI**
+
+</div>
+
+```bash
+agy plugin install https://github.com/smhndz/unhide
+```
+
+<div dir="rtl">
+
+**GitHub Copilot CLI**
+
+</div>
+
+```bash
+copilot plugin marketplace add smhndz/unhide
+copilot plugin install unhide@unhide
+```
+
+<div dir="rtl">
+
+**OpenCode 2**
+
+</div>
+
+```bash
+opencode plugin add github:smhndz/unhide
+```
+
+<div dir="rtl">
+
+**OpenCode 1**  
+في ملف `opencode.json`:
+
+</div>
+
+```json
+{ "plugin": ["unhide@git+https://github.com/smhndz/unhide.git"] }
+```
+
+<div dir="rtl">
+
+**Pi**
+
+</div>
+
+```bash
+pi install git:github.com/smhndz/unhide
+```
+
+<div dir="rtl">
+
+**Gemini CLI و Windsurf و Kimi Code وغيرها**  
+المهارة بدون hooks:
 
 </div>
 
@@ -41,6 +121,16 @@ npx skills add smhndz/unhide
 ```
 
 <div dir="rtl">
+
+### ماذا يعمل وأين
+
+| البرنامج | ماذا تفعل فيه | جُرّبت |
+|---|---|---|
+| Claude Code و Codex و Copilot CLI و Antigravity CLI و OpenCode 1 و 2 و Pi | تفحص كل تعديل | نعم |
+| Cursor | نفس الشيء بحسب توثيقه | ليس بعد |
+| Gemini CLI وغيره | يشغّل المساعد الفحص بنفسه | التثبيت فقط |
+
+"جُرّبت" تعني: في البرنامج الحقيقي على ويندوز، مع ردود مكتوبة مسبقاً بدل النموذج. جعلته يكتب معالجاً يخفي خطأ ثم نظرت إلى ما وصله. لم تُجرّب على macOS و Linux بعد.
 
 تدعم Python و JavaScript و TypeScript و Java و C#. التفاصيل في [النسخة الإنكليزية](README.md). الرخصة MIT.
 

@@ -1,5 +1,6 @@
 {
   "name": "unhide",
+  "description": "Catches handlers that hide errors.",
   "owner": {
     "name": "smhndz"
   },

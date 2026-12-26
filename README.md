@@ -3,7 +3,7 @@
 <p align="center"><b>Your coding agent stops hiding errors to make the build green.</b></p>
 
 <p align="center">
-  <a href="#install"><img src="https://img.shields.io/badge/Claude_Code-plugin-d97757" alt="Claude Code plugin"></a>
+  <a href="#install"><img src="https://img.shields.io/badge/works_in-Claude_Code_%7C_Codex_%7C_Antigravity_%7C_Copilot_%7C_OpenCode_%7C_Pi-d97757" alt="Works in Claude Code, Codex, Antigravity, Copilot, OpenCode and Pi"></a>
   <a href="LICENSE"><img src="https://img.shields.io/badge/license-MIT-2f6feb" alt="License: MIT"></a>
 </p>
 
@@ -49,11 +49,71 @@ Needs Python 3.8 or newer.
 /plugin install unhide@unhide
 ```
 
-**Codex and other agents** (the agent runs the check itself; not tested in Codex yet)
+**Codex**
+
+```bash
+codex plugin marketplace add smhndz/unhide
+codex plugin add unhide@unhide
+```
+
+Start Codex, type `/hooks` and trust the hooks once. Until then they do not run.
+
+**Cursor**
+
+```bash
+git clone https://github.com/smhndz/unhide "$HOME/.cursor/plugins/local/unhide"
+```
+
+Then reload the window.
+
+**Antigravity CLI**
+
+```bash
+agy plugin install https://github.com/smhndz/unhide
+```
+
+**GitHub Copilot CLI**
+
+```bash
+copilot plugin marketplace add smhndz/unhide
+copilot plugin install unhide@unhide
+```
+
+**OpenCode 2**
+
+```bash
+opencode plugin add github:smhndz/unhide
+```
+
+**OpenCode 1**  
+In `opencode.json`:
+
+```json
+{ "plugin": ["unhide@git+https://github.com/smhndz/unhide.git"] }
+```
+
+**Pi**
+
+```bash
+pi install git:github.com/smhndz/unhide
+```
+
+**Gemini CLI, Windsurf, Kimi Code and others**  
+The skill without the hooks:
 
 ```bash
 npx skills add smhndz/unhide
 ```
+
+### What works where
+
+| Agent | What it does there | Tried |
+|---|---|---|
+| Claude Code, Codex, Copilot CLI, Antigravity CLI, OpenCode 1 and 2, Pi | Checks each edit | yes |
+| Cursor | The same, going by its documentation | not yet |
+| Gemini CLI and others | The agent runs the check itself. | only that it installs |
+
+"Tried" means: in the real program, on Windows, with scripted replies in place of a model. I had it write a handler that hides an error, and looked at what it was told. macOS and Linux are not tried yet. If it does not work for you, please [open an issue](https://github.com/smhndz/unhide/issues).
 
 ## What it catches
 

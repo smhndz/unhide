@@ -1,0 +1,18 @@
+{
+  "version": 1,
+  "hooks": {
+    "PostToolUse": [
+      {
+        "matcher": "Edit|Write",
+        "hooks": [
+          {
+            "type": "command",
+            "bash": "sh \"${PLUGIN_ROOT}/hooks/run.cmd\" copilot",
+            "powershell": "& \"${PLUGIN_ROOT}/hooks/run.cmd\" copilot",
+            "timeoutSec": 15
+          }
+        ]
+      }
+    ]
+  }
+}

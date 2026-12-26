@@ -1,0 +1,42 @@
+{
+  "name": "unhide",
+  "version": "0.2.0",
+  "description": "Catches error handlers that hide a failure, right after your agent writes them.",
+  "author": {
+    "name": "smhndz",
+    "url": "https://github.com/smhndz"
+  },
+  "homepage": "https://github.com/smhndz/unhide",
+  "repository": "https://github.com/smhndz/unhide",
+  "license": "MIT",
+  "keywords": [
+    "error-handling",
+    "exceptions",
+    "code-quality",
+    "linting"
+  ],
+  "skills": "./skills/",
+  "hooks": "./hooks/codex.json",
+  "interface": {
+    "displayName": "Unhide",
+    "shortDescription": "Catches handlers that hide errors",
+    "longDescription": "Unhide reads the error handlers your agent just wrote and sends it back when one swallows a failure and returns a normal-looking value.",
+    "developerName": "smhndz",
+    "category": "Developer Tools",
+    "capabilities": [
+      "Interactive",
+      "Read",
+      "Write"
+    ],
+    "defaultPrompt": [
+      "Fix the broad except warnings without hiding errors.",
+      "Check this file for hidden failures."
+    ],
+    "websiteURL": "https://github.com/smhndz/unhide",
+    "supportURL": "https://github.com/smhndz/unhide/issues",
+    "brandColor": "#0C8A4B",
+    "composerIcon": "./assets/icon.svg",
+    "logo": "./assets/icon.svg",
+    "screenshots": []
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "description": "Catches handlers that hide errors",
+  "hooks": {
+    "PostToolUse": [
+      {
+        "matcher": "apply_patch",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "sh \"${PLUGIN_ROOT}/hooks/run.cmd\"",
+            "commandWindows": "cmd /d /c \"${PLUGIN_ROOT}\\hooks\\run.cmd\"",
+            "timeout": 15
+          }
+        ]
+      }
+    ]
+  }
+}
