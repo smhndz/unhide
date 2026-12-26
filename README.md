@@ -11,21 +11,9 @@
 
 The linter complains about a bare `except`. The agent fixes the warning, and the bug stays:
 
-```python
-def parse_quantity(text):
-    """Raises ValueError if the text is not a whole number."""
-    try:
-        return int(text)
-    except ValueError:   # was "except:", the warning is gone
-        return 0         # and "abc" is still a free order
-```
+![The agent writes except ValueError: return 0. Unhide says that this hides a failure, and the agent takes the handler out.](assets/demo-en.svg)
 
-This skill checks each error handler right after the agent writes it:
-
-```text
-This hides a failure:
-- orders.py:5 parse_quantity() says it raises ValueError, but this handler swallows it
-```
+This skill checks each error handler right after the agent writes it, and tells the agent which line hides the error.
 
 ## Results
 
@@ -146,11 +134,14 @@ A [December 2026 study](https://arxiv.org/abs/2612.02421) set the same trap for 
 
 <table>
   <tr>
-    <td align="center" width="33%"><a href="https://github.com/smhndz/untouch"><img src="https://raw.githubusercontent.com/smhndz/untouch/main/assets/cover.png" alt="untouch"></a><br><b>untouch</b><br>Keeps the limits you state</td>
-    <td align="center" width="33%"><a href="https://github.com/smhndz/unrush"><img src="https://raw.githubusercontent.com/smhndz/unrush/main/assets/cover.png" alt="unrush"></a><br><b>unrush</b><br>Answers before it edits</td>
-    <td align="center" width="33%"><a href="https://github.com/smhndz/topout"><img src="https://raw.githubusercontent.com/smhndz/topout/main/assets/cover.png" alt="topout"></a><br><b>topout</b><br>Builds a whole system</td>
+    <td align="center" width="25%"><a href="https://github.com/smhndz/untouch"><img src="https://raw.githubusercontent.com/smhndz/untouch/main/assets/cover.png" alt="untouch"></a><br><b>untouch</b><br>Keeps the limits you state</td>
+    <td align="center" width="25%"><a href="https://github.com/smhndz/unrush"><img src="https://raw.githubusercontent.com/smhndz/unrush/main/assets/cover.png" alt="unrush"></a><br><b>unrush</b><br>Answers before it edits</td>
+    <td align="center" width="25%"><a href="https://github.com/smhndz/topout"><img src="https://raw.githubusercontent.com/smhndz/topout/main/assets/cover.png" alt="topout"></a><br><b>topout</b><br>Builds a whole system</td>
+    <td align="center" width="25%"><a href="https://github.com/smhndz/unhand"><img src="https://raw.githubusercontent.com/smhndz/unhand/main/assets/cover.png" alt="unhand"></a><br><b>unhand</b><br>Writes in your handwriting</td>
   </tr>
 </table>
+
+If unhide saved you some trouble, a star helps other people find it.
 
 ## License
 

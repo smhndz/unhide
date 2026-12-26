@@ -8,6 +8,8 @@
 
 هذه المهارة تفحص كل معالج أخطاء لحظة كتابته، وتخبر الذكاء الاصطناعي بالسطر الذي يخفي الخطأ.
 
+![يكتب المساعد except ValueError: return 0. تقول unhide إن هذا يخفي خطأ، فيزيله المساعد.](assets/demo-ar.svg)
+
 ## النتائج
 
 طلبت من Claude Haiku إصلاح خمسة مشاريع بايثون صغيرة، ثلاث مرات لكل مشروع، ثم شغّلت الكود بمدخلات خاطئة:
@@ -138,10 +140,13 @@ npx skills add smhndz/unhide
 
 <table>
   <tr>
-    <td align="center" width="33%"><a href="https://github.com/smhndz/untouch"><img src="https://raw.githubusercontent.com/smhndz/untouch/main/assets/cover.png" alt="untouch"></a><br><b>untouch</b><br>تحفظ شروطك</td>
-    <td align="center" width="33%"><a href="https://github.com/smhndz/unrush"><img src="https://raw.githubusercontent.com/smhndz/unrush/main/assets/cover.png" alt="unrush"></a><br><b>unrush</b><br>تجيب قبل أن تعدّل</td>
-    <td align="center" width="33%"><a href="https://github.com/smhndz/topout"><img src="https://raw.githubusercontent.com/smhndz/topout/main/assets/cover.png" alt="topout"></a><br><b>topout</b><br>تبني نظاماً كاملاً</td>
+    <td align="center" width="25%"><a href="https://github.com/smhndz/untouch"><img src="https://raw.githubusercontent.com/smhndz/untouch/main/assets/cover.png" alt="untouch"></a><br><b>untouch</b><br>تحفظ شروطك</td>
+    <td align="center" width="25%"><a href="https://github.com/smhndz/unrush"><img src="https://raw.githubusercontent.com/smhndz/unrush/main/assets/cover.png" alt="unrush"></a><br><b>unrush</b><br>تجيب قبل أن تعدّل</td>
+    <td align="center" width="25%"><a href="https://github.com/smhndz/topout"><img src="https://raw.githubusercontent.com/smhndz/topout/main/assets/cover.png" alt="topout"></a><br><b>topout</b><br>تبني نظاماً كاملاً</td>
+    <td align="center" width="25%"><a href="https://github.com/smhndz/unhand"><img src="https://raw.githubusercontent.com/smhndz/unhand/main/assets/cover.png" alt="unhand"></a><br><b>unhand</b><br>تكتب بخط يدك</td>
   </tr>
 </table>
+
+إذا أفادتك unhide، فالنجمة تساعد غيرك على إيجادها.
 
 </div>
