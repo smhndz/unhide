@@ -1,0 +1,50 @@
+name: Report a problem / الإبلاغ عن مشكلة
+description: Something in unhide does not work as it should / شيء في unhide لا يعمل كما يجب
+labels:
+- bug
+body:
+- type: markdown
+  attributes:
+    value: 'Write in English or Arabic. This page is public, so leave out keys, names and private code.
+
+
+      اكتب بالعربية أو الإنكليزية. هذه الصفحة عامة، فلا تضع مفاتيح أو أسماء أو كوداً خاصاً.'
+- type: textarea
+  id: what
+  attributes:
+    label: The error handler, and what unhide said / معالج الخطأ، وما الذي قالته unhide
+    description: 'Paste the few lines of code. Say if it should have been stopped and was not, or was stopped and should not have been.
+
+      الصق الأسطر القليلة من الكود، واذكر هل كان يجب إيقافها ولم تُوقف، أو أُوقفت بلا سبب.'
+  validations:
+    required: true
+- type: dropdown
+  id: agent
+  attributes:
+    label: AI agent / المساعد
+    options:
+    - Claude Code
+    - Codex
+    - Cursor
+    - Antigravity CLI
+    - GitHub Copilot CLI
+    - OpenCode
+    - Pi
+    - Gemini CLI
+    - Another one (name it below)
+  validations:
+    required: true
+- type: dropdown
+  id: system
+  attributes:
+    label: System / النظام
+    options:
+    - Windows
+    - macOS
+    - Linux
+  validations:
+    required: true
+- type: textarea
+  id: error
+  attributes:
+    label: Error text, versions, anything else / نص الخطأ والإصدارات وأي شيء آخر
